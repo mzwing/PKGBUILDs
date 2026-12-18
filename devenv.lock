@@ -60,11 +60,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796771619,
-        "narHash": "sha256-7YHOqIuRL4HKSvp6lGntI7DoBIBDVyD3bSUjV2Sseg4=",
+        "lastModified": 1797511581,
+        "narHash": "sha256-qyJ6WBRvMLGUQszrnNlJY0yZ74WVB91mXlbwrlgk3Bc=",
         "owner": "cachix",
         "repo": "nixpkgs-python",
-        "rev": "45f7931c711da3d1152ca975dc3258de13ca4948",
+        "rev": "dde364e3951d3ed35db9674dec1035171a5bedc2",
         "type": "github"
       },
       "original": {
