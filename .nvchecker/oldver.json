@@ -21,8 +21,8 @@
       "creation_time": "2026-11-23T21:16:43Z"
     },
     "latchshot-git": {
-      "version": "665a51036151b0d4afdf1cedca24771013f0994d",
-      "revision": "665a51036151b0d4afdf1cedca24771013f0994d"
+      "version": "51d8d1354cc4d0d6201ee78f47b06adfd2cab1ab",
+      "revision": "51d8d1354cc4d0d6201ee78f47b06adfd2cab1ab"
     },
     "relvi": {
       "version": "0.1.3",
@@ -53,8 +53,8 @@
       "creation_time": "2026-08-22T05:21:51Z"
     },
     "xwayclip-git": {
-      "version": "16cc8f7a081aef8b651610914488eed2b5d91641",
-      "revision": "16cc8f7a081aef8b651610914488eed2b5d91641"
+      "version": "49d629a9e1d7c339bca6ad372cf276af4e1fb285",
+      "revision": "49d629a9e1d7c339bca6ad372cf276af4e1fb285"
     }
   }
 }
