@@ -25,14 +25,14 @@
       "revision": "51d8d1354cc4d0d6201ee78f47b06adfd2cab1ab"
     },
     "relvi": {
-      "version": "0.1.3",
-      "gitref": "refs/tags/relvi-v0.1.3",
-      "url": "https://github.com/so1ve/relvi/releases/tag/relvi-v0.1.3",
-      "creation_time": "2026-11-22T19:43:11Z"
+      "version": "0.1.4",
+      "gitref": "refs/tags/relvi-v0.1.4",
+      "url": "https://github.com/so1ve/relvi/releases/tag/relvi-v0.1.4",
+      "creation_time": "2026-12-22T13:09:06Z"
     },
     "relvi-git": {
-      "version": "a7b47516f4cdda2748d08a31e4cfebb78d74bb02",
-      "revision": "a7b47516f4cdda2748d08a31e4cfebb78d74bb02"
+      "version": "81c536dab82a8c037a3be84e28af6b569a4f5cd3",
+      "revision": "81c536dab82a8c037a3be84e28af6b569a4f5cd3"
     },
     "serenity-bin": {
       "version": "1.1.0-beta.3"
