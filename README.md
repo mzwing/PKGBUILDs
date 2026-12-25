@@ -4,7 +4,7 @@ My AUR packages, with some scripts to help with updating them.
 
 ## Usage
 
-With [direnv](https://direnv.net/) installed and integrated into your shell, the environment activates automatically; otherwise run `devenv shell` first.
+With [devenv](https://devenv.sh/) shell integration (`devenv hook`), the environment activates automatically; otherwise run `devenv shell` first.
 
 Everything goes through one entry point, `tools/cli.py`:
 

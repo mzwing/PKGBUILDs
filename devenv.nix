@@ -3,10 +3,7 @@
   lib,
   ...
 }: {
-  languages.shell = {
-    enable = true;
-    lsp.enable = true;
-  };
+  languages.shell.enable = true;
 
   languages.python = {
     enable = true;
@@ -19,16 +16,13 @@
       sync.enable = true;
     };
 
-    lsp = {
-      enable = true;
-      package = pkgs.ty;
-    };
+    lsp.package = pkgs.ty;
   };
 
   packages = with pkgs;
     [
       nvchecker
-      shfmt
+      ruff
     ]
     ++ lib.optionals stdenv.hostPlatform.isLinux [
       pacman
@@ -39,9 +33,22 @@
     export MAKEPKG_CONF="${pkgs.pacman}/etc/makepkg.conf"
   '';
 
+  files = let
+    mcpServers.devenv = {
+      command = "devenv";
+      args = ["mcp"];
+    };
+  in {
+    ".mcp.json".json = {inherit mcpServers;};
+    ".agents/plugins/devenv/plugin.json".json.name = "devenv";
+    ".agents/plugins/devenv/mcp_config.json".json = {inherit mcpServers;};
+  };
+
   enterTest = ''
     bash-language-server --version
     nvchecker --version
+    ruff --version
+    shellcheck --version
     shfmt --version
     python --version
     uv --version

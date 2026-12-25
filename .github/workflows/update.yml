@@ -28,15 +28,15 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
 
-      - uses: cachix/install-nix-action@v31
-
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/install-nix-action@v32
         with:
-          name: devenv
+          extra_nix_config: |
+            extra-substituters = https://devenv.cachix.org
+            extra-trusted-public-keys = devenv.cachix.org-1:w1cLUi8dv3hnoSPGAuibQv+f9TZLr6cv/Hm9XgU50cw=
 
       - name: Install devenv
         shell: bash
-        run: nix profile add nixpkgs#devenv
+        run: nix profile add github:cachix/devenv/latest
 
       # Runs outside `devenv shell` so the old environment is never built, and
       # before every other step so they all use the refreshed one.
