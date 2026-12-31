@@ -21,8 +21,8 @@
       "creation_time": "2026-11-23T21:16:43Z"
     },
     "latchshot-git": {
-      "version": "de66bc0f44a30267f14c95189f234667e768fcca",
-      "revision": "de66bc0f44a30267f14c95189f234667e768fcca"
+      "version": "cb48e20152948277a508a98d7f8d4c808468dab1",
+      "revision": "cb48e20152948277a508a98d7f8d4c808468dab1"
     },
     "relvi": {
       "version": "0.1.4",
@@ -31,8 +31,8 @@
       "creation_time": "2026-12-22T13:09:06Z"
     },
     "relvi-git": {
-      "version": "85767221048d84b54c33f25b7d1887c598c91f51",
-      "revision": "85767221048d84b54c33f25b7d1887c598c91f51"
+      "version": "12a77d63fabd62b2dd524678b910d526109c9ea8",
+      "revision": "12a77d63fabd62b2dd524678b910d526109c9ea8"
     },
     "serenity-bin": {
       "version": "1.1.0-beta.3"
